@@ -1,4 +1,5 @@
 # Virat Kohli Performance Dashboard (Power BI)
+<img width="1017" height="698" alt="Virat Kohli Dashboard" src="https://github.com/user-attachments/assets/9273e23a-15c8-47a6-9e76-0f2ef4ed7138" />
 
 ## Project Overview
 
